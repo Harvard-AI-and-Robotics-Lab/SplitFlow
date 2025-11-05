@@ -19,7 +19,7 @@ SplitFlow extends FlowEdit by leveraging LLMs to decompose editing prompt into p
 
 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/Harvard-AI-and-Robotics-Lab/SplitFlow
 cd SplitFlow
 ```
 
